@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Afuego Barber Shop</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+
+<body>
+  <!-- NAV -->
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="brand" href="#inicio">
+        <img src="assets/logo.png" alt="Afuego Barber Shop" class="brand__logo"/>
+        <span class="brand__name">Afuego Barber Shop</span>
+      </a>
+
+      <nav class="menu" id="menu">
+        <a href="#servicios">Servicios</a>
+        <a href="#barberos">Barberos</a>
+        <a href="#productos">Productos</a>
+        <a href="#sedes">Sedes</a>
+        <a href="#contacto" class="btn btn--ghost">Contacto</a>
+      </nav>
+
+      <button class="burger" id="burger" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="container hero__grid">
+      <div class="hero__left">
+        <div class="tag">Cortes • Barba • Estilo</div>
+        <h1>Tu look, <span class="accent">a fuego</span>.</h1>
+        <p>
+          Barberos con nivel, atención firme y detalles finos.
+          Agenda y cae con confianza.
+        </p>
+
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="https://wa.me/57XXXXXXXXXX" target="_blank" rel="noreferrer">
+            Reservar por WhatsApp
+          </a>
+          <a class="btn btn--soft" href="#barberos">Ver barberos</a>
+        </div>
+
+        <div class="hero__stats">
+          <div class="stat">
+            <div class="stat__num">8</div>
+            <div class="stat__label">Barberos</div>
+          </div>
+          <div class="stat">
+            <div class="stat__num">2</div>
+            <div class="stat__label">Sedes</div>
+          </div>
+          <div class="stat">
+            <div class="stat__num">100%</div>
+            <div class="stat__label">Actitud</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__right">
+        <div class="hero__card">
+          <div class="hero__cardTop">
+            <span class="pill">Afuego</span>
+            <span class="pill pill--muted">Barber Shop</span>
+          </div>
+
+          <div class="hero__logoWrap">
+            <img src="assets/logo.png" alt="Logo Afuego" />
+          </div>
+
+          <div class="hero__cardBottom">
+            <div class="mini">
+              <div class="mini__title">Horario</div>
+              <div class="mini__text">Lun–Dom • 10:00am – 9:00pm</div>
+            </div>
+            <div class="mini">
+              <div class="mini__title">Reservas</div>
+              <div class="mini__text">WhatsApp / Presencial</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero__glow"></div>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section class="section" id="servicios">
+    <div class="container">
+      <div class="section__head">
+        <h2>Servicios</h2>
+        <p>Lo clásico, lo pro y lo que está en tendencia.</p>
+      </div>
+
+      <div class="grid grid--3">
+        <article class="card">
+          <div class="card__icon">✂️</div>
+          <h3>Corte</h3>
+          <p>Fade, taper, clásico, crop, mullet… lo que pidas, bien hecho.</p>
+        </article>
+
+        <article class="card">
+          <div class="card__icon">🧔</div>
+          <h3>Barba</h3>
+          <p>Perfilado, arreglo completo, toallas calientes y detalle fino.</p>
+        </article>
+
+        <article class="card">
+          <div class="card__icon">🔥</div>
+          <h3>Combo</h3>
+          <p>Corte + barba + asesoría rápida para dejarte “a fuego”.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- BARBEROS -->
+  <section class="section section--dark" id="barberos">
+    <div class="container">
+      <div class="section__head">
+        <h2>Barberos</h2>
+        <p>Elige tu barbero y mira su portafolio (fotos/videos).</p>
+      </div>
+
+      <div class="grid grid--4" id="barbersGrid"></div>
+    </div>
+  </section>
+
+  <!-- PRODUCTOS -->
+  <section class="section" id="productos">
+    <div class="container">
+      <div class="section__head">
+        <h2>Productos</h2>
+        <p>También vendemos productos para que el flow te dure toda la semana.</p>
+      </div>
+
+      <div class="grid grid--3">
+        <article class="product">
+          <div class="product__badge">Top</div>
+          <h3>Shampoo</h3>
+          <p>Para cuero cabelludo limpio y cabello con movimiento.</p>
+        </article>
+
+        <article class="product">
+          <div class="product__badge">Pro</div>
+          <h3>Cera para el cabello</h3>
+          <p>Fijación real sin dejar el cabello tieso ni pesado.</p>
+        </article>
+
+        <article class="product">
+          <div class="product__badge">Premium</div>
+          <h3>Máquinas de peluquería</h3>
+          <p>Opciones para uso personal o trabajo (consultar referencias).</p>
+        </article>
+
+        <article class="product">
+          <div class="product__badge">Nuevo</div>
+          <h3>Recortadora de vello de nariz</h3>
+          <p>Compacta, práctica y fácil de usar.</p>
+        </article>
+
+        <article class="product">
+          <div class="product__badge">Clásico</div>
+          <h3>Lociones</h3>
+          <p>Aromas para salir con presencia y seguridad.</p>
+        </article>
+
+        <article class="product product--cta">
+          <h3>¿Quieres catálogo y precios?</h3>
+          <p>Escríbenos y te enviamos disponibilidad y recomendaciones.</p>
+          <a class="btn btn--primary" href="https://wa.me/57XXXXXXXXXX" target="_blank" rel="noreferrer">
+            Pedir catálogo
+          </a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEDES -->
+  <section class="section section--dark" id="sedes">
+    <div class="container">
+      <div class="section__head">
+        <h2>Sedes</h2>
+        <p>Cae a la que te quede más cerca.</p>
+      </div>
+
+      <div class="locations">
+        <article class="location">
+          <div class="location__info">
+            <h3>Sede 2do piso</h3>
+            <p>📍 Cra 3ra # 49-75 - sede 2do piso</p>
+            <a class="btn btn--soft" target="_blank" rel="noreferrer"
+               href="https://maps.app.goo.gl/dLvVGSFRy6kFpWYx9">
+              Abrir en Google Maps
+            </a>
+          </div>
+          <div class="location__map">
+            <iframe
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://www.google.com/maps?q=Cra%203ra%20%2349-75&output=embed">
+            </iframe>
+          </div>
+        </article>
+
+        <article class="location">
+          <div class="location__info">
+            <h3>Sede Trailer</h3>
+            <p>📍 Calle 52 # 3 - esquina sede trailer</p>
+            <a class="btn btn--soft" target="_blank" rel="noreferrer"
+               href="https://www.google.com/maps/search/?api=1&query=Calle%2052%20%233%20esquina">
+              Abrir en Google Maps
+            </a>
+          </div>
+          <div class="location__map">
+            <iframe
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://www.google.com/maps?q=Calle%2052%20%233%20esquina&output=embed">
+            </iframe>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="section" id="contacto">
+    <div class="container contact">
+      <div class="contact__box">
+        <h2>Contacto</h2>
+        <p>Agenda, dudas o catálogo. Te respondemos rápido.</p>
+        <div class="contact__actions">
+          <a class="btn btn--primary" href="https://wa.me/57XXXXXXXXXX" target="_blank" rel="noreferrer">WhatsApp</a>
+          <a class="btn btn--ghost" href="#inicio">Volver arriba</a>
+        </div>
+        <div class="contact__note">
+          <b>57XXXXXXXXXX</b> .
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODAL PORTAFOLIO BARBEROS -->
+  <div class="modal" id="modal">
+    <div class="modal__backdrop" id="modalBackdrop"></div>
+    <div class="modal__panel" role="dialog" aria-modal="true" aria-label="Portafolio del barbero">
+      <div class="modal__top">
+        <div class="modal__title" id="modalTitle">Portafolio</div>
+        <button class="modal__close" id="modalClose" aria-label="Cerrar">✕</button>
+      </div>
+
+      <div class="modal__body">
+        <div class="modal__media" id="modalMedia"></div>
+      </div>
+
+      <div class="modal__bottom">
+        <button class="btn btn--soft" id="prevMedia">Anterior</button>
+        <button class="btn btn--primary" id="nextMedia">Siguiente</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img src="assets/logo.png" alt="Afuego" />
+        <div>
+          <div class="footer__name">Afuego Barber Shop</div>
+          <div class="footer__sub">Estilo • Respeto • Nivel</div>
+        </div>
+      </div>
+      <div class="footer__copy">© <span id="year"></span> Afuego Barber Shop. Todos los derechos reservados.</div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
